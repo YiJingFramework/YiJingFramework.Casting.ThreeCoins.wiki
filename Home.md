@@ -4,4 +4,4 @@ Welcome to the `YiJingFramework.Casting.ThreeCoins` wiki!
 
 This package makes it easier to derive from a painting and compare two paintings.
 
-[Here](./Examples) is also a quick guide to this package.
+[Here](./Use-Cases) are some use cases of this package.
