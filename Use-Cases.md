@@ -1,3 +1,5 @@
+在命名空间目录 `Example` 中可以找到所有的代码。
+
 You can find all the projects in the solution directory `Example`.
 
 # `PaintingCasting`
